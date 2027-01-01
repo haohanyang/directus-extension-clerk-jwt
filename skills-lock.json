@@ -1,0 +1,19 @@
+{
+  "skills": {
+    "directus": {
+      "commit": "4d6cbad11b1f1a3be3b75f18ef1232bce8c18248",
+      "computedHash": "6d127203804ba0c03e559d2035a439183210e267c987d2ee30a2aac40f9a47b7",
+      "skillPath": "skills/directus/SKILL.md",
+      "source": "directus/agent-skills",
+      "sourceType": "github"
+    },
+    "directus-extensions": {
+      "commit": "4d6cbad11b1f1a3be3b75f18ef1232bce8c18248",
+      "computedHash": "1ffc11fe56b51bde571ce5b9f0a753fd2de3f9da6e8b03fd60ff477d5356cd7f",
+      "skillPath": "skills/directus-extensions/SKILL.md",
+      "source": "directus/agent-skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
